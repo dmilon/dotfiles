@@ -25,6 +25,5 @@
 		"SublimeLinter",
 		"SublimeLinter-contrib-standard",
 		"SublimeLinter-contrib-standardrb",
-		"WakaTime",
 	],
 }

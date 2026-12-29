@@ -1,0 +1,5 @@
+# False positive: keyboard shortcut "shift+cmd+down"
+keybindings.json:generic-api-key:101
+301c1124ffa156484c22732bd8f10a0902120d1c:keybindings.json:generic-api-key:101
+# Invalid WakaTime key: the account was deleted
+4a25160a9f01f2819a1886938b07e9f424cea934:WakaTime.sublime-settings:generic-api-key:2
